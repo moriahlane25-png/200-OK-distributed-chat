@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>200-OK-distributed-chat</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Login Screen -->
+    <div id="login-screen">
+        <div class="login-container">
+
+            <h1>200-OK-distributed-chat</h1>
+            <p>Connect and chat with other users</p>
+
+            <form id="login-form">
+
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your username"
+                    maxlength="30"
+                    required
+                >
+
+                <label for="server-select">Select Server</label>
+                <select id="server-select">
+                    <option value="server1">Server 1</option>
+                    <option value="server2">Server 2</option>
+                    <option value="server3">Server 3</option>
+                </select>
+
+                <button type="submit">Join Chat</button>
+
+            </form>
+        </div>
+    </div>
+
+
+    <!-- Chat Screen -->
+    <div id="chat-screen" class="hidden">
+
+        <!-- Chat Header -->
+        <header class="chat-header">
+
+            <h2>200-OK-distributed-chat</h2>
+
+            <div class="connection-info">
+
+                <span id="current-user"></span>
+
+                <span id="current-server"></span>
+
+                <!-- Connection Status -->
+                <span
+                    id="connection-status"
+                    class="connection-status connecting"
+                    aria-live="polite"
+                >
+                    Connecting...
+                </span>
+
+                <button id="logout-button">Logout</button>
+
+            </div>
+
+        </header>
+
+
+        <!-- Main Chat Layout -->Git: Clone.
+        <main class="chat-layout">
+
+            <!-- Chat Feed -->
+            <section class="chat-container">
+
+                 <h3>200-OK-distributed-chat</h3>
+
+                <div id="chat-feed" class="chat-feed">
+                    <!-- Chat messages appear here -->
+                </div>
+
+                <form id="message-form" class="message-form">
+
+                    <input
+                        type="text"
+                        id="message-input"
+                        placeholder="Type a message..."
+                        required
+                    >
+
+                    <button type="submit">Send</button>
+
+                </form>
+
+            </section>
+
+
+            <!-- Online Users Sidebar -->
+            <aside class="online-sidebar">
+
+                <h3>Online Users</h3>
+
+                <div id="online-users">
+                    <!-- Online users appear here -->
+                </div>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
