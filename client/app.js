@@ -49,7 +49,7 @@ const CONNECTION_TIMEOUT = 8000;
 const servers = {
     server1: "ws://localhost:8765",
     server2: "ws://localhost:8766",
-    server3: "ws://localhost:8767"
+    
 };
 
 const serverNames = ["server1", "server2", "server3"];
