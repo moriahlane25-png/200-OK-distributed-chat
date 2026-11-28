@@ -52,7 +52,7 @@ const servers = {
     
 };
 
-const serverNames = ["server1", "server2", "server3"];
+const serverNames = ["server1", "server2"];
 
 let serverIndex = 0;
 
